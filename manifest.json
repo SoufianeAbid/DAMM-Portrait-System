@@ -1,0 +1,11 @@
+{
+  "name": "DAMM Portrait System",
+  "slug": "damm-portrait-system",
+  "version": "1.0.0",
+  "description": "An experimental portrait art-direction framework for ChatGPT.",
+  "platform": "ChatGPT",
+  "project_type": "prompt-and-instructions",
+  "entry_point": "prompts/DAMM-Core.md",
+  "license": "MIT",
+  "status": "initial-release"
+}
